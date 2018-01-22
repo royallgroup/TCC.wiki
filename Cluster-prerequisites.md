@@ -1,5 +1,7 @@
 A list of cluster dependencies.
 
+Though this list sets out the relationships between clusters, there may be additional dependencies in the code in practice. For example detection of sp4 rings requires detection of sp3 rings. This means this list needs to be empirically checked.
+
 * 6Z -> 5A
 * 7K -> 5A
 * 8A -> sp5b,7A
