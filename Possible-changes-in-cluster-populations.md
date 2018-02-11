@@ -1,0 +1,4 @@
+The refactoring work of early 2018 should not affect the populations of clusters reported unless the method for cluster detection has purposely been changed. Sometimes a change in the algorithm is made when there is an obvious error. This page documents these changes so that differences between the old and new versions are documented.
+
+* 12K detection. Extra particle should be bonded to particles 0, 9 and 10 of 11C but no others in the 11C. Previous algorithm checked for lack of bond to 2-8 but not to particle 1 of 11C. This change may slightly decrease the number of 12Ks detected.
+* 13K detection. Due to a misplaced pointer, some 13Ks were falsely detected. This may decrease the number of 13Ks detected although it is likely the old version will segfault if it finds one of the false 13Ks.
