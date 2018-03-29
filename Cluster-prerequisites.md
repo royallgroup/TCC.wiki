@@ -13,21 +13,23 @@ Though this list sets out the relationships between clusters, there may be addit
 * 9X -> 6A, sp4b
 * 10A -> sp4b
 * 10B -> 7A, 9B
-* 10K -> 6A, 9K
+* 10K -> 9K
 * 10W -> sp5b
 * 11A -> 6A
-* 11B -> 7A, 9B 
+* 11B -> 9B 
 * 11C -> 7A
 * 11E -> 7A, 9B
 * 11F -> 5A, 6A
-* 11W -> 7A, 9B, 10B
-* 12A -> 7A, 11C
+* 11W -> 10B
+* 12A -> 11C
 * 12B -> 7A
-* 12D -> 7A, 9B, 11E
-* 12E -> 5A, 6A, 11F
-* 12K -> 6A, 11A
-* 13A -> 7A, 12B
+* 12D -> 7A, 11E
+* 12E -> 5A, 11F
+* 12K -> 11A
+* 13A -> 12B
 * 13B -> 7A
 * 13K -> 5A, 6A, 11F
 * HCP -> 5A
 * FCC -> 4A, 5A
+* BCC9 -> sp4b, 6A
+* BCC15 -> 6A
