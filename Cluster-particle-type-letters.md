@@ -36,5 +36,5 @@ Below is a list of all particle types with the order of letters corresponding to
 * 13K   - SBBBBBBBBBBOO
 * BCC9  - SBBBBBBBB
 * BCC15 - SOOOOOOBBBBBBBB
-* FCC   - SBBOOBBOBBOOO#
+* FCC   - SBBOOBBOBBOOO
 * HCP   - Unknown
