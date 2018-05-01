@@ -1,3 +1,9 @@
 ## Development goals/Ideas
 
-* Implement some sort of system to turn off the analysis of certain particle types as not all clusters are always needed. This should respect the hierarchy so that if a large cluster is computed the required smaller clusters are automatically selected.
+Compile TCC as  a library so it can be called from an MC simulation. This will require:
+* Allowing input parameters as function arguments not as file read
+* Some way to output key info - either hc or s arrays or even just totals depending on exactly what is desired
+
+Allowing custom bond networks. This will require disentangling the bond and analysis functions slightly. Initially it would be fine to read the bond network from a file. Later it would be good to pass the bonds to a function so it can be run as a library.
+
+Parallel processing of multiple frames using openmp. This requires the global variables to be protected with something like threadprivate and some sort of reduction for collection of the totals at the end.
