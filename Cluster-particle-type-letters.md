@@ -29,7 +29,7 @@ Below is a list of all particle types with the order of letters corresponding to
 * 12A   - SOOBBBBBBBBB
 * 12B   - SBOOOOOOBBBB
 * 12D   - OOOOBBBBBBBB
-* 12E   - OOOOOOBBBBBB
+* 12E   - BBBBBBBBBBBB
 * 12K   - BBBBBBBBOOSB
 * 13A   - SOOBBBBBBBBBB
 * 13B   - SOOBBBBBBBBBB
